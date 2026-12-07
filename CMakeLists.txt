@@ -10,7 +10,7 @@ add_subdirectory(operating_system-posix/nano_compress_command_line)
 
 add_subdirectory(operating_system-posix/nano_http_libcurl)
 
-add_subdirectory(operating_system-netbsd/node_netbsd)
+#add_subdirectory(operating_system-netbsd/node_netbsd)
 add_subdirectory(operating_system-posix/acme_posix)
 #add_subdirectory(operating_system-darwin/acme_darwin)
 add_subdirectory(operating_system-netbsd/acme_netbsd)
