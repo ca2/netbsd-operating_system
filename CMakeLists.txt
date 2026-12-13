@@ -1,6 +1,12 @@
 cmake_minimum_required(VERSION 3.16)
 project(netbsd-operating_system)
 
+set(package_ui_default OFF)
+if(BUILD_OUTPUT_PLATFORM MATCHES "^netbsd/xfce/")
+    set(package_ui_default ON)
+endif()
+option(CA2_BUILD_PACKAGE_UI "Build the package progress UI for NetBSD/Xfce" ${package_ui_default})
+
 
 
 #add_subdirectory(operating_system-posix/nano_dynamic_library_dl)
